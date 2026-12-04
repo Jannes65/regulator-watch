@@ -1,7 +1,32 @@
 # Regulator Watch
 
 Internal reference for AI Notary. One living page tracking where financial
-regulators require someone to **prove what an automated system did or decided**.
+regulators require someone to **prove what an automated system did or decided**,
+plus the public weekly edition shown on the AI Notary website at
+https://www.ai-notary.ai/watch.
+
+## Two things, two audiences
+
+- `index.html` is the internal working page. It is **not published**.
+- `docs/` is the only folder GitHub Pages serves:
+  - `docs/editions/<YYYY-MM-DD>.json` — one public edition per week, plain text
+    and links only, in the format the website reads
+    (`regulator-watch-edition/1`). Once committed, an edition never changes:
+    its fixed link, www.ai-notary.ai/watch/<date>, is what a weekly post points at.
+  - `docs/editions/index.json` — every edition, newest first.
+  - `docs/index.html` and `docs/404.html` — redirect anyone arriving at the
+    old github.io address to www.ai-notary.ai/watch.
+
+GitHub Pages setting: branch `main`, folder `/docs`.
+
+Before committing an edition, run:
+
+```
+python3 scripts/check_edition.py
+```
+
+It checks the format, the public language rules, the index, and that no
+earlier edition has been changed.
 
 ## What this is
 
@@ -16,9 +41,9 @@ the page said on any past date.
 
 ## Reading it
 
-There is no hosting and no build step. `index.html` is a single self-contained
-page: clone the repo and open it in a browser, or read it on GitHub. Everything
-it needs is `assets/style.css` alongside it.
+The working page has no hosting and no build step. `index.html` is a single
+self-contained page: clone the repo and open it in a browser. Everything it
+needs is `assets/style.css` alongside it.
 
 ## How it updates
 
@@ -33,6 +58,11 @@ between these markers:
 | `WATCH:LOG_START` / `WATCH:LOG_END` | update log (prepend only) |
 
 Leave those comments in the file. Everything else is hand-maintained.
+
+It then writes that week's public edition to `docs/editions/`, adds it to
+`docs/editions/index.json`, and runs `scripts/check_edition.py` until it passes.
+Nothing is public until you push, so the Monday review covers the public
+edition too.
 
 The task commits for you but does not push — pushing needs credentials the
 sandbox does not have. Monday morning there is a commit waiting; review it and
@@ -70,6 +100,9 @@ opened, that is recorded as a coverage gap rather than summarised second-hand.
 ## Structure
 
 ```
-index.html        the page
-assets/style.css  the only stylesheet
+index.html                 the internal working page (not published)
+assets/style.css           its only stylesheet
+docs/editions/*.json       the public weekly editions (published)
+docs/index.html, 404.html  redirects to www.ai-notary.ai/watch (published)
+scripts/check_edition.py   the check run before committing an edition
 ```
