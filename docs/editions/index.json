@@ -1,7 +1,11 @@
 {
   "schema": "regulator-watch-index/1",
-  "latest": "2026-12-04",
+  "latest": "2026-12-07",
   "editions": [
+    {
+      "id": "2026-12-07",
+      "headline": "New York asks firms to prove what an AI agent did, and the Bank of England writes down what that record would have to look like."
+    },
     {
       "id": "2026-12-04",
       "headline": "South Africa opens its AI consultation, and the EU's new product liability rules apply from 9 December."

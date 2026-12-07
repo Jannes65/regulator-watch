@@ -1,0 +1,532 @@
+{
+  "schema": "regulator-watch-edition/1",
+  "id": "2026-12-07",
+  "covers": "Sweep of 7 December 2026, covering the week to 7 December",
+  "headline": "New York asks firms to prove what an AI agent did, and the Bank of England writes down what that record would have to look like.",
+  "summary": "New York's financial regulator opened a request for information on consumer-facing AI agents that treats being able to evidence a human approval as an essential function, and asks firms to explain why, where an agent's reasoning cannot be captured, it cannot. On the same day a Bank of England and FCA consortium described the record in detail: append-only, tamper-evident, retained, sufficient to reconstruct what a system saw and did. That report binds nobody and says so. In Europe, supervisors turned their AI priority into an inspection programme for 2027.",
+  "highlights": [
+    {
+      "jurisdiction": "United States",
+      "regulator": "New York Department of Financial Services",
+      "title": "Request for Information Regarding Consumer-Facing Agentic AI",
+      "date": "2026-12-03",
+      "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+      "point": "The regulator names auditability as a risk and asks how an agent's reasoning is documented and kept, who in the chain can keep it, and how a consumer's authorisation is recorded as evidence of permission to act. Where that information cannot reliably be captured, firms are asked to say why not. It is a request for information, so nothing is required today, and the answers are owed to the supervisor rather than to the consumer.",
+      "deadline": "Responses by 16 February 2027",
+      "proof_quote": "Being able to confirm and evidence that a transaction was approved by a human is an essential function,"
+    },
+    {
+      "jurisdiction": "United Kingdom",
+      "regulator": "Bank of England and FCA AI Consortium",
+      "title": "Artificial Intelligence Consortium Report 2026",
+      "date": "2026-12-03",
+      "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+      "point": "A year of workshops by 26 members from financial institutions, technology providers and academia, sitting in a personal capacity. Its evidence categories describe records that can be added to but not rewritten and that reveal any alteration, kept with access and retention controls, and for agents records sufficient to reconstruct what they did. The report states that it does not reflect the views of the Bank or the FCA, is not formal guidance, and that the categories are an analytical aid rather than additional requirements.",
+      "deadline": null,
+      "proof_quote": "support reconstruction of what the system saw and did at a given time"
+    },
+    {
+      "jurisdiction": "European Union",
+      "regulator": "ESMA and national competent authorities",
+      "title": "Common Supervisory Action on the use of AI in investment services",
+      "date": "2026-12-01",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+      "point": "Supervisors across the Union will examine during 2027 how firms use AI in investment services: client-facing chatbots and tools supporting investment decisions, who is accountable for AI outputs, oversight of third-party tools, and safeguards against inaccurate outputs and bias. The announcement names no record-keeping or explanation expectation; the methodology supervisors will use is not published.",
+      "deadline": "Carried out during 2027",
+      "proof_quote": null
+    }
+  ],
+  "jurisdictions": [
+    {
+      "name": "European Union",
+      "regulators": [
+        "European Commission AI Office",
+        "EBA",
+        "EIOPA",
+        "ESMA",
+        "EDPB",
+        "ECB / SSM"
+      ],
+      "status": "active",
+      "items": [
+        {
+          "kind": "guidance",
+          "title": "Common Supervisory Action on the use of AI in investment services",
+          "regulator": "ESMA and national competent authorities",
+          "date": "2026-12-01",
+          "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+          "summary": "Replaces the September 2026 announcement that AI would become a supervisory priority from 2027. Supervisors will examine how firms use AI in investment services, who is accountable for outputs, how third-party and publicly available tools are overseen, and the safeguards against inaccurate outputs and bias, under MiFID II. No documentation, logging or explanation expectation is named.",
+          "deadline": "Carried out during 2027",
+          "proof_quote": null
+        },
+        {
+          "kind": "guidance",
+          "title": "Innovation monitoring: nearly all EU banks use AI",
+          "regulator": "EBA",
+          "date": "2026-12-03",
+          "url": "https://eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+          "summary": "AI use is reported at 99 per cent of EU and EEA banks, up 26 percentage points since 2023, with agentic AI starting to emerge and dependence on a small number of mostly non-EU providers flagged as a concentration risk. A measurement, not an obligation.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "consultation",
+          "title": "Consultation on RTS on the Operational Risk Management Framework (EBA/CP/2026/18)",
+          "regulator": "EBA",
+          "date": "2026-08-26",
+          "url": "https://www.eba.europa.eu/sites/default/files/2026-08/44997535-0b67-4d01-93eb-79de2c62c028/CP%20on%20RTS%20on%20OpRisk%20management%20framework.pdf",
+          "summary": "Names the risks of the growing use of AI and requires model soundness to be assessed where models are used for decisions such as pricing or client profiling. It deals with model risk and data governance, not with a duty per decision.",
+          "deadline": "Closes 31 December 2026",
+          "proof_quote": "minimum data quality controls, such as audit trails"
+        },
+        {
+          "kind": "enforcement",
+          "title": "Coordinated enforcement action for 2027: automated decision-making in recruitment",
+          "regulator": "EDPB",
+          "date": "2026-11-11",
+          "url": "https://www.edpb.europa.eu/news/edpb-adopts-statement-on-review-of-the-republic-of-korea-adequacy-processor-bcr_en",
+          "summary": "Data protection authorities will test, across the Union, the right not to be subject to solely automated decisions together with the right of access in automated candidate screening. Pairing the two means controllers will be asked to produce the record of a particular automated decision. The action launches in the course of 2027.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "enforcement",
+          "title": "Dutch data protection authority fines Uber EUR 824,990,000 for unlawful automated decision-making",
+          "regulator": "Autoriteit Persoonsgegevens (via EDPB)",
+          "date": "2026-10-08",
+          "url": "https://www.edpb.europa.eu/news/dutch-dpa-fines-uber-eur-824-990-000-for-unlawful-automated-decision-making-and-insufficient_en",
+          "summary": "Breaches of GDPR Article 22 and Article 13: driver accounts were deactivated automatically over suspected fraud or low ratings from 2018 to 2022, without the information drivers were owed. The largest penalty yet for automated decisions about people. Under appeal.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "law",
+          "title": "AI Act: event logs, their retention, and the right to an explanation",
+          "regulator": "European Union",
+          "date": null,
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "summary": "High-risk systems must record events automatically over their lifetime (Article 12), and deployers must keep those logs for at least six months; financial institutions keep them as part of their financial-services documentation (Article 26(6)). Since 2 August 2026 a person affected by a decision based on a high-risk system can ask the deployer for an explanation (Article 86).",
+          "deadline": null,
+          "proof_quote": "clear and meaningful explanations of the role of the AI system in the decision-making procedure and the main elements of the decision taken"
+        },
+        {
+          "kind": "law",
+          "title": "Digital Omnibus on AI, Regulation (EU) 2026/1744",
+          "regulator": "European Union",
+          "date": "2026-07-08",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+          "summary": "Moves the high-risk obligations for Annex III systems, credit scoring included, to 2 December 2027. Article 86, the right to an explanation, was not amended.",
+          "deadline": "Annex III high-risk rules apply from 2 December 2027",
+          "proof_quote": null
+        },
+        {
+          "kind": "awaited",
+          "title": "Guidelines on classifying high-risk AI systems (AI Act Article 6(5))",
+          "regulator": "European Commission",
+          "date": null,
+          "url": "https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems",
+          "summary": "A draft was published on 19 May 2026 and consultation closed on 23 July 2026. The Commission says the final guidelines will be published before the high-risk rules apply; no date is given.",
+          "deadline": null,
+          "proof_quote": null
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "regulators": [
+        "FCA",
+        "Bank of England / PRA",
+        "ICO"
+      ],
+      "status": "active",
+      "items": [
+        {
+          "kind": "guidance",
+          "title": "Artificial Intelligence Consortium Report 2026",
+          "regulator": "Bank of England and FCA AI Consortium",
+          "date": "2026-12-03",
+          "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+          "summary": "The fullest description yet of what an evidence trail for an AI decision would contain: records that can be added to but not rewritten and that allow any alteration to be detected, held with appropriate access and retention controls, and for agents records sufficient to reconstruct their actions. It also records the conflict that privacy requirements may restrict retention of the very evidence needed to reconstruct a decision. Its status is the weakest of any document here: 26 members sat in a personal capacity, it does not reflect the views of the Bank or the FCA, it is not formal guidance or an indication of future policy, and the evidence categories are an analytical aid rather than additional regulatory requirements. No retention period and no individual right.",
+          "deadline": null,
+          "proof_quote": "Records that can be added to but not rewritten, and that allow any alteration to be detected, support reconstruction"
+        },
+        {
+          "kind": "awaited",
+          "title": "ICO guidance on automated decision-making and profiling",
+          "regulator": "ICO",
+          "date": "2026-11-17",
+          "url": "https://www.fca.org.uk/publication/corporate/regulatory-initiatives-grid-november-2026.pdf",
+          "summary": "The UK regulators' joint Regulatory Initiatives Grid says the ICO is finalising this guidance after its consultation, and that it covers firms using personal data to approve or deny people for financial products automatically.",
+          "deadline": "Publication planned for Winter 2026",
+          "proof_quote": null
+        },
+        {
+          "kind": "guidance",
+          "title": "AI in financial services: good practice and areas for improvement",
+          "regulator": "FCA",
+          "date": "2026-10-19",
+          "url": "https://www.fca.org.uk/publications/good-poor-practice/ai-financial-services",
+          "summary": "The first UK text to set out an audit trail as an expectation: good practice includes logging AI interactions so firms can handle complaints and investigate when a consumer challenges an outcome. It creates no new requirement, fixes no retention period and gives no individual right.",
+          "deadline": null,
+          "proof_quote": "Firms kept records of consumer prompts, outputs, model versions, applied filters and escalation decisions"
+        },
+        {
+          "kind": "law",
+          "title": "UK GDPR Article 22C: safeguards for significant automated decisions",
+          "regulator": "UK Parliament (Data (Use and Access) Act 2025, section 80)",
+          "date": "2026-02-05",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/80",
+          "summary": "In force since 5 February 2026. For significant decisions taken solely by automated means, the controller must inform the person, let them make representations, obtain human intervention and contest the decision.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "guidance",
+          "title": "ICO guidance on the safeguards for automated decision-making",
+          "regulator": "ICO",
+          "date": null,
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/what-are-the-adm-safeguards/",
+          "summary": "The clearest per-decision reconstruction expectation from any regulator in this watch. Human reviewers must also have the authority to change the decision.",
+          "deadline": null,
+          "proof_quote": "use a system that is able to deliver an audit trail showing the key decision points that formed the basis for the decision"
+        },
+        {
+          "kind": "awaited",
+          "title": "Statutory code of practice on AI and automated decision-making",
+          "regulator": "ICO",
+          "date": null,
+          "url": "https://www.legislation.gov.uk/uksi/2026/425/made",
+          "summary": "Regulations in force since 12 May 2026 require the Information Commissioner to prepare the code, covering transparency and explainability, bias and discrimination, and rights and redress. No publication date has been set.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "enforcement",
+          "title": "FCA fines Dinosaur Merchant Bank GBP 338,000 for surveillance failures",
+          "regulator": "FCA",
+          "date": "2026-03-24",
+          "url": "https://www.fca.org.uk/publication/final-notices/dinosaur-merchant-bank-limited-2026.pdf",
+          "summary": "Some USD 3.05bn of orders and trades were not captured and reviewed by the firm's automated surveillance system. Not an AI case, but a firm fined because it could not show what its automated system was doing.",
+          "deadline": null,
+          "proof_quote": "There was no written record documenting the manual surveillance undertaken"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "regulators": [
+        "CFPB",
+        "FTC",
+        "Federal Reserve",
+        "OCC",
+        "NAIC",
+        "New York DFS",
+        "California CDI",
+        "Texas TDI",
+        "Illinois DOI",
+        "Massachusetts DOI",
+        "Connecticut CID",
+        "Colorado DOI"
+      ],
+      "status": "active",
+      "items": [
+        {
+          "kind": "consultation",
+          "title": "Request for Information Regarding Consumer-Facing Agentic AI",
+          "regulator": "New York Department of Financial Services",
+          "date": "2026-12-03",
+          "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+          "summary": "Four parts: background on agentic AI in financial services, data use and training, agent actions and controls, and cybersecurity risks posed by AI agents. It names auditability as a risk, observing that it may not always be possible to verify whether an action was taken by a person or by an agent, and if by an agent, why. Firms are asked how an agent's information, data and underlying reasoning are documented and maintained, who can capture and keep it, and where it cannot reliably be captured, why not. A further question asks how a consumer's authorisation is documented, transmitted and maintained as evidence of permission to act, and what controls show it has not been changed without the consumer's express consent. Responses are encouraged, not required, and will inform future policy.",
+          "deadline": "Responses by 16 February 2027",
+          "proof_quote": "Being able to confirm and evidence that a transaction was approved by a human is an essential function,"
+        },
+        {
+          "kind": "consultation",
+          "title": "Proposed Supplemental Bulletin on AI Testing in Insurance (draft Bulletin MC-25A)",
+          "regulator": "Connecticut Insurance Department",
+          "date": "2026-12-03",
+          "url": "https://portal.ct.gov/cid/consumer-information-center/supplemental-bulletin-on-ai",
+          "summary": "Carries testing past deployment, with re-evaluation when monitoring, incidents, complaints or material changes indicate earlier results no longer hold. Insurers should keep documentation sufficient to demonstrate how each AI tool was tested, and testing of agentic behaviour covers whether a tool stays within its authorised scope and can be halted, with mechanisms to return control to a human. The department says it does not expand the requirements of the earlier bulletin, requires no routine filing and no certification, and prescribes no documentation format. The current draft is not final.",
+          "deadline": "Public comment period open through January 15, 2027",
+          "proof_quote": "Insurers should maintain documentation sufficient to demonstrate how each AI Tool was tested and to support the Department's assessment of compliance."
+        },
+        {
+          "kind": "guidance",
+          "title": "AI Risk Evaluation Supplement, adopted by the NAIC Big Data and AI (H) Working Group",
+          "regulator": "NAIC",
+          "date": "2026-11-16",
+          "url": "https://content.naic.org/committees/h/big-data-artificial-intelligence-wg",
+          "summary": "An optional examination instrument: insurers must demonstrate risk-based oversight to regulators, and documents are requested so regulators can corroborate what management says. It creates no legal duties of its own. The minutes of the vote are not yet published.",
+          "deadline": null,
+          "proof_quote": "the record shows that overrides actually occur and are documented with reasons"
+        },
+        {
+          "kind": "guidance",
+          "title": "NAIC Model Bulletin on the Use of Artificial Intelligence Systems by Insurers",
+          "regulator": "NAIC",
+          "date": null,
+          "url": "https://content.naic.org/sites/default/files/cmte-h-big-data-artificial-intelligence-wg-ai-model-bulletin.pdf.pdf",
+          "summary": "Adopted in 24 states and jurisdictions. Insurance departments may request inventories of AI systems and documentation of validation, testing and auditing. The duty to produce records runs to the regulator, not to the consumer.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "law",
+          "title": "Regulation B, 12 CFR 1002.9: reasons for adverse action",
+          "regulator": "CFPB",
+          "date": null,
+          "url": "https://www.ecfr.gov/current/title-12/part-1002/section-1002.9",
+          "summary": "The one hard federal duty of its kind for credit. The CFPB's two circulars on applying it to complex algorithms were withdrawn in May 2025; the regulation itself still binds.",
+          "deadline": null,
+          "proof_quote": "must be specific and indicate the principal reason(s) for the adverse action"
+        },
+        {
+          "kind": "guidance",
+          "title": "Model Risk Management: Revised Guidance (OCC Bulletin 2026-13, Federal Reserve SR 26-2)",
+          "regulator": "OCC and Federal Reserve",
+          "date": "2026-04-17",
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html",
+          "summary": "Replaces SR 11-7. The old standard of documentation detailed enough for someone unfamiliar with a model to understand it is gone, and generative and agentic AI models are expressly outside the scope.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "awaited",
+          "title": "Interagency request for information on model risk management and AI",
+          "regulator": "OCC, Federal Reserve and FDIC",
+          "date": null,
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html",
+          "summary": "Announced in April 2026 for the near future, covering banks' use of AI including generative and agentic AI. Not yet issued.",
+          "deadline": null,
+          "proof_quote": null
+        }
+      ]
+    },
+    {
+      "name": "Singapore",
+      "regulators": [
+        "Monetary Authority of Singapore"
+      ],
+      "status": "quiet",
+      "items": [
+        {
+          "kind": "guidance",
+          "title": "Guidelines on Artificial Intelligence Risk Management for Financial Institutions",
+          "regulator": "MAS",
+          "date": "2026-10-07",
+          "url": "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions",
+          "summary": "The first dated AI compliance obligation in this watch, binding licensees from banks and insurers to credit bureaux. Documentation must let an independent party reproduce the work, and Section 5 adds logging duties for human oversight, monitoring and access to AI systems.",
+          "deadline": "Sections 3 and 4 from 7 October 2027; Sections 5 and 6 by 7 October 2028",
+          "proof_quote": "sufficiently detailed for an independent party, such as a reviewer or auditor, to understand and potentially replicate the implementation of the AI system or model and its evaluation and testing process"
+        },
+        {
+          "kind": "speech",
+          "title": "Building trusted foundations for digital finance",
+          "regulator": "MAS (Chia Der Jiun, Managing Director)",
+          "date": "2026-10-09",
+          "url": "https://www.mas.gov.sg/news/speeches/2026/building-trusted-foundations-for-digital-finance",
+          "summary": "Introduces version 1.1 of the industry Safeguards for Agentic Finance at Runtime: agent identity and authorisation, checking each proposed agent action against the user's mandate before it runs, and accountability and auditability.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "awaited",
+          "title": "Consultation on further guidance for agentic AI",
+          "regulator": "MAS",
+          "date": null,
+          "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions",
+          "summary": "MAS intends to consult the financial sector in 2027 on what additional guidance on agentic AI would be useful.",
+          "deadline": null,
+          "proof_quote": null
+        }
+      ]
+    },
+    {
+      "name": "Australia",
+      "regulators": [
+        "APRA",
+        "ASIC",
+        "OAIC"
+      ],
+      "status": "quiet",
+      "items": [
+        {
+          "kind": "law",
+          "title": "Privacy Act: transparency about automated decisions (APP 1.7 to 1.9)",
+          "regulator": "OAIC",
+          "date": null,
+          "url": "https://www.legislation.gov.au/C2024A00128/asmade/2024-12-10/text/original/pdf",
+          "summary": "Entities that use computer programs for decisions that could significantly affect people must say in their privacy policy what kinds of personal information and decisions are involved. A disclosure duty about categories, not a right to an explanation of a particular decision.",
+          "deadline": "Commences 10 December 2026",
+          "proof_quote": null
+        },
+        {
+          "kind": "guidance",
+          "title": "Guidance and fact sheets on transparency for AI and automated decision-making",
+          "regulator": "OAIC",
+          "date": "2026-09-30",
+          "url": "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making",
+          "summary": "Confirms the narrow reading: three privacy-policy disclosures, with no duty to explain an individual decision and no record-keeping duty.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "guidance",
+          "title": "System Risk Outlook, November 2026",
+          "regulator": "APRA",
+          "date": "2026-11-12",
+          "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026",
+          "summary": "APRA is intensifying its focus on AI-related risks and deepening supervisory engagement. The proof it asks for is owed to the supervisor and is about risk management, not about any particular decision.",
+          "deadline": null,
+          "proof_quote": "whether institutions can demonstrate that emerging risks are being effectively identified and managed"
+        },
+        {
+          "kind": "guidance",
+          "title": "Letter to all regulated entities on AI risk",
+          "regulator": "APRA",
+          "date": null,
+          "url": null,
+          "summary": "April 2026. After a deep-dive on large banks, insurers and superannuation trustees, APRA found assurance practices not keeping pace with AI, criticised point-in-time and sample-based assurance, and said it will take stronger supervisory action where AI risks are not controlled.",
+          "deadline": null,
+          "proof_quote": "Monitoring should be continuous and proportionate to the criticality of the use case."
+        },
+        {
+          "kind": "awaited",
+          "title": "APRA and ASIC guidance on using AI safely and effectively",
+          "regulator": "APRA and ASIC",
+          "date": null,
+          "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026",
+          "summary": "Confirmed as in development in November 2026, with no date. APRA's own forward plan for supervising AI risk, promised in April 2026, has not been published.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "awaited",
+          "title": "Final updated market integrity guidance for AI-enabled trading (draft RG 265)",
+          "regulator": "ASIC",
+          "date": null,
+          "url": "https://download.asic.gov.au/media/q2uduvy3/attachment-1-to-cs63-published-24-september-2026.pdf",
+          "summary": "Consultation closed on 5 November 2026. The draft brings AI and agentic trading algorithms into participants' control assessments, and requires changes to controls and filters to be recorded and reconstructable; the duty attaches to the settings, not to each decision.",
+          "deadline": null,
+          "proof_quote": null
+        }
+      ]
+    },
+    {
+      "name": "South Africa",
+      "regulators": [
+        "FSCA",
+        "Prudential Authority",
+        "SARB",
+        "National Credit Regulator",
+        "Information Regulator"
+      ],
+      "status": "active",
+      "items": [
+        {
+          "kind": "consultation",
+          "title": "Governance and regulatory considerations for artificial intelligence in the South African financial sector",
+          "regulator": "FSCA, Prudential Authority and SARB",
+          "date": "2026-12-01",
+          "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf",
+          "summary": "A joint discussion paper, with no new requirements yet. Section 3.10 asks whether firms should keep, for a defined minimum period, enough about the inputs, model version and outputs of AI-driven consumer decisions for their basis to be reconstructed if a consumer complains. Section 3.11 on agentic AI says governance should be designed before harm occurs. After consultation the authorities plan industry workshops towards a firm position.",
+          "deadline": "Comments close 26 February 2027",
+          "proof_quote": "to allow the basis of those decisions to be reconstructed if a consumer raises a complaint"
+        },
+        {
+          "kind": "speech",
+          "title": "Address on finance, regulation and AI, University of Johannesburg",
+          "regulator": "Prudential Authority (Fundi Tshazibana, Chief Executive Officer)",
+          "date": "2026-05-08",
+          "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/speeches/speeches-by-governors/2026/tshazibana-finance-regulation-ai",
+          "summary": "States the accountability principle in terms and puts accept-or-reject decisions at the centre: firms should apply recognised explainability techniques, especially for high-impact decisions.",
+          "deadline": null,
+          "proof_quote": "Financial institutions are accountable for the explainability of decisions taken, even those informed by AI."
+        },
+        {
+          "kind": "law",
+          "title": "POPIA section 71: automated decision-making",
+          "regulator": "Information Regulator",
+          "date": null,
+          "url": null,
+          "summary": "An automated loan rejection requires human review and a way to appeal, and the person may make representations. The Information Regulator has issued no guidance on section 71 and no enforcement notice under it.",
+          "deadline": null,
+          "proof_quote": "sufficient information about the underlying logic"
+        },
+        {
+          "kind": "law",
+          "title": "Credit Bureau Association Code of Conduct under POPIA",
+          "regulator": "Information Regulator",
+          "date": "2022-09-16",
+          "url": "https://inforegulator.org.za/codes-of-conduct/",
+          "summary": "Approved by the Information Regulator and in force since 4 November 2022. It states that the automated-decision prohibition does not directly affect credit bureaux, and fixes no retention period. Its review date is 4 November 2027.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "law",
+          "title": "FAIS standards for automated advice",
+          "regulator": "FSCA",
+          "date": null,
+          "url": null,
+          "summary": "Apply to robo-advice regardless of technology: algorithm monitoring, review and testing, internal controls and system governance.",
+          "deadline": null,
+          "proof_quote": null
+        },
+        {
+          "kind": "awaited",
+          "title": "National AI policy (draft published as General Notice 3880 of 2026)",
+          "regulator": "Department of Communications and Digital Technologies",
+          "date": null,
+          "url": "https://www.gov.za/sites/default/files/gcis_document/202604/54477gen3880.pdf",
+          "summary": "The draft would oblige developers and deployers to provide sufficiently explainable AI outputs in high-risk contexts such as credit scoring. Comments closed on 10 June 2026; the final policy has not been published.",
+          "deadline": null,
+          "proof_quote": null
+        }
+      ]
+    },
+    {
+      "name": "Global bodies",
+      "regulators": [
+        "FSB",
+        "BIS / BCBS",
+        "IOSCO",
+        "IAIS",
+        "OECD"
+      ],
+      "status": "quiet",
+      "items": [
+        {
+          "kind": "guidance",
+          "title": "Sound Practices for Responsible Adoption of Artificial Intelligence",
+          "regulator": "FSB",
+          "date": "2026-10-15",
+          "url": "https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence-ai/",
+          "summary": "Twelve non-binding practices that national authorities may implement. Sound Practice 3 asks for records that support auditability and verifiability, protected from unauthorised modification or deletion, and immutable where possible; the final text adds that documentation should support the reconstruction of actions, particularly for agentic AI.",
+          "deadline": null,
+          "proof_quote": "Financial institutions retain sufficient records throughout the AI lifecycle to document actions, decisions, recommendations and outputs made by, or with the assistance of AI"
+        },
+        {
+          "kind": "guidance",
+          "title": "Supervisory Toolkit for AI Use in Capital Markets (FR/02/2026)",
+          "regulator": "IOSCO",
+          "date": "2026-05-25",
+          "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD823.pdf",
+          "summary": "Lists AI decision and usage logs, including inputs, outputs and system logic, among supervisory expectations, and scales the transparency required to the risk of each use case.",
+          "deadline": null,
+          "proof_quote": "maintain comprehensive audit trails to enable supervisory review"
+        },
+        {
+          "kind": "guidance",
+          "title": "Application Paper on the supervision of artificial intelligence",
+          "regulator": "IAIS",
+          "date": null,
+          "url": "https://www.iais.org/uploads/2025/07/Application-Paper-on-the-supervision-of-artificial-intelligence.pdf",
+          "summary": "July 2025. Frames the duty as explaining outcomes, and asks for documentation of AI outputs and of any fairness testing.",
+          "deadline": null,
+          "proof_quote": "supervisors should require that insurers are able to meaningfully explain the outcomes of the AI systems that they use"
+        }
+      ]
+    }
+  ]
+}
