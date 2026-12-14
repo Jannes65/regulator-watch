@@ -1,7 +1,11 @@
 {
   "schema": "regulator-watch-index/1",
-  "latest": "2026-12-07",
+  "latest": "2026-12-14",
   "editions": [
+    {
+      "id": "2026-12-14",
+      "headline": "Britain's data regulator publishes final guidance telling organisations to keep records good enough to reconstruct an automated decision."
+    },
     {
       "id": "2026-12-07",
       "headline": "New York asks firms to prove what an AI agent did, and the Bank of England writes down what that record would have to look like."
